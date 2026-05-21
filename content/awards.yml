@@ -4,8 +4,60 @@ description: |
     The third TaxonWorks Annual Awards! To help celebrate over 11 years of development behind TaxonWorks and its community we look forward to this fun light-hearted event that recognizes the diverse contributions to our community. We ask anyone connected to our network to nominate folks. Winners all receive TaxonWorks swag. Please join us in congratulating everyone and thanks for your nominations and awardee updates coming from the broader community.
   </p>
 awards:
-#  - title: ''
-#    description: ''
-#    icon: 'IconName'
-#    winners:
-#      - ''
+  - title: "Don't Panic Award"
+    description: "The forces behind two of the biggest TW communities, they've dealt with a lot of issues, and they never seem to panic."
+    icon: 'IconClimb'
+    winners:
+      - Jim Woolley
+      - Michelle Esposito
+  - title: 'Ford Prefect Award'
+    description: 'Esay going researchers exploring new spaces and tackling daunting tasks with an amicable casualness'
+    icon: 'IconMountains'
+    winners:
+      - Shane Tilton
+      - Josh Pletcher
+      - Samuel Brown
+      - Luke Kresslein
+      - Davide Dal Pos
+  - title: 'Deep Thought Award'
+    description: 'For their willingness, dedication and effort in designing a new task involving new semantics'
+    icon: 'IconThink'
+    winners:
+      - Tristan Schirok
+      - Jakob Jilg
+  - title: '(Never throw in the) Towel Award'
+    description: 'For sticking with it through transition after transition, may we all be as passionate at her career stage'
+    icon: 'IconTowel'
+    winners:
+      - Barb Denno
+  - title: Heart of Gold Award
+    description: For travelling straight to the heart of TaxonWorks operations, and dedication in the face of many improbabilities
+    icon: 'IconAstronaut'
+    winners:
+      - Christopher Marshall
+  - title: Babelfish Award
+    description: Someone who exemplifies what open source communities hope for when finding collaborators who help to develop both the code and the community
+    icon: 'IconFish'
+    winners:
+      - Lily Hart
+      - Geoff Ower
+  - title: Revenous Bugblatter Beast of Traal Award
+    description: If you can't see it, it thinks it can't see you, for her efforts on improving absence data, and wrangling all sorts of challenges
+    icon: 'IconIncognito'
+    winners:
+      - Bronwyn Williams
+  - title: Coordinating the Mice Experiments
+    description: A stellar addition to our SFG Team - a shout out to him as a person marching through the issues (GitHub) tickets with extreme prejudice and helping others to make progress on may of them
+    icon: 'IconGithub'
+    winners:
+      - Tom Klein
+  - title: 42 Award
+    description: Our deepest thinker, training AI to think for us
+    icon: 'IconChip'
+    winners:
+      - Dmitry Mozzherin
+  - title: Hitchhiker's Guide Award
+    description: For scaling their relentless, and exemplary, data gathering, if there ever is a Guide, you'll see their work in the "Grasshoppers" section
+    icon: 'IconPlanets'
+    winners:
+      - Team OSF

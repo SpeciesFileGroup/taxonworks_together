@@ -1,7 +1,7 @@
 year: 2026
 description: |
   <p>
-    The third TaxonWorks Annual Awards! To help celebrate over 11 years of development behind TaxonWorks and its community we look forward to this fun light-hearted event that recognizes the diverse contributions to our community. We ask anyone connected to our network to nominate folks. Winners all receive TaxonWorks swag. Please join us in congratulating everyone and thanks for your nominations and awardee updates coming from the broader community.
+    The third TaxonWorks Annual Awards! To help celebrate over 11 years of development behind TaxonWorks and its community we look forward to this fun light-hearted event that recognizes the diverse contributions to our community. We ask anyone connected to our network to nominate folks. Winners all receive TaxonWorks swag. Please join us in congratulating everyone and thanks for your nominations and awardee updates coming from the broader community. This year's theme references a book many of us love!
   </p>
 awards:
   - title: "Don't Panic Award"
@@ -11,7 +11,7 @@ awards:
       - Jim Woolley
       - Michelle Esposito
   - title: 'Ford Prefect Award'
-    description: 'Esay going researchers exploring new spaces and tackling daunting tasks with an amicable casualness'
+    description: 'Easy going researchers exploring new spaces and tackling daunting tasks with an amicable casualness'
     icon: 'IconMountains'
     winners:
       - Shane Tilton
@@ -41,13 +41,13 @@ awards:
     winners:
       - Lily Hart
       - Geoff Ower
-  - title: Revenous Bugblatter Beast of Traal Award
+  - title: Ravenous Bugblatter Beast of Traal Award
     description: If you can't see it, it thinks it can't see you, for her efforts on improving absence data, and wrangling all sorts of challenges
     icon: 'IconIncognito'
     winners:
       - Bronwyn Williams
   - title: Coordinating the Mice Experiments
-    description: A stellar addition to our SFG Team - a shout out to him as a person marching through the issues (GitHub) tickets with extreme prejudice and helping others to make progress on may of them
+    description: A stellar addition to our SFG Team - a shout out to him as a person marching through the issues (GitHub) tickets with extreme prejudice and helping others to make progress on them as well
     icon: 'IconGithub'
     winners:
       - Tom Klein

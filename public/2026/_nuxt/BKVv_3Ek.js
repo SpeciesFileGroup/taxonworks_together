@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{H as e,M as t,ct as n,it as r,t as i,z as a}from"#entry";import{n as o,t as s}from"./BKUNOcCm.js";var c={};function l(i,c){return r(),a(t,null,[e(o),n(i.$slots,`default`),e(s)],64)}var u=i(c,[[`render`,l]]);export{u as default};

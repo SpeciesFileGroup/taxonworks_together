@@ -63,6 +63,10 @@ const logoLink = ref(null)
 
 const previousEvents = computed(() => [
   {
+    label: 'TaxonWorks Together 2026',
+    action: () => window.open('/2026')
+  },
+  {
     label: 'TaxonWorks Together 2025',
     action: () => window.open('/2025')
   },
